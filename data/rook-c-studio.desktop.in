@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Rook C Studio
+Comment=Native C editor, project builder and terminal
+Exec=rook-c-studio
+TryExec=rook-c-studio
+Icon=dev.rook.CStudio
+Terminal=false
+Categories=Development;IDE;TextEditor;
+StartupNotify=true

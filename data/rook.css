@@ -1,0 +1,151 @@
+window {
+    background: #1e1e1e;
+    color: #d4d4d4;
+}
+
+headerbar {
+    min-height: 42px;
+    padding: 2px 6px;
+    background: #252526;
+    color: #eeeeee;
+    border-bottom: 1px solid #171717;
+}
+
+headerbar button {
+    min-width: 28px;
+    min-height: 28px;
+    margin: 2px;
+    padding: 3px 8px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background: transparent;
+    color: #d4d4d4;
+}
+
+headerbar button:hover {
+    background: #37373d;
+    border-color: #45454b;
+}
+
+headerbar button:active {
+    background: #45454b;
+}
+
+#rook-sidebar {
+    background: #252526;
+    border-right: 1px solid #151515;
+}
+
+#rook-section-title {
+    color: #bbbbbb;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+#rook-project-label {
+    color: #eeeeee;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#rook-file-list {
+    background: #252526;
+}
+
+#rook-file-list row {
+    min-height: 26px;
+    background: transparent;
+}
+
+#rook-file-list row:hover {
+    background: #2a2d2e;
+}
+
+#rook-file-list row:selected {
+    background: #37373d;
+}
+
+notebook > header {
+    background: #252526;
+    border-bottom: 1px solid #151515;
+}
+
+notebook > header tab {
+    min-height: 32px;
+    padding: 0 8px;
+    background: #2d2d2d;
+    color: #aaaaaa;
+    border-right: 1px solid #202020;
+}
+
+notebook > header tab:checked {
+    background: #1e1e1e;
+    color: #ffffff;
+    border-top: 2px solid #4d9de0;
+}
+
+notebook > stack {
+    background: #1e1e1e;
+}
+
+#rook-source-view,
+#rook-output-view {
+    background: #1e1e1e;
+    color: #d4d4d4;
+    font-family: "Monospace";
+    font-size: 10pt;
+}
+
+#rook-output-frame {
+    background: #1e1e1e;
+    border-top: 1px solid #3a3a3a;
+}
+
+#rook-muted-label {
+    color: #888888;
+    font-size: 10px;
+}
+
+#rook-status-bar {
+    background: #007acc;
+    color: #ffffff;
+    font-size: 10px;
+}
+
+#rook-status-bar label {
+    color: #ffffff;
+}
+
+button {
+    outline: none;
+}
+
+#rook-bottom-notebook {
+    background: #1e1e1e;
+    border-top: 1px solid #3a3a3a;
+}
+
+#rook-bottom-notebook treeview {
+    background: #1e1e1e;
+    color: #d4d4d4;
+}
+
+#rook-bottom-notebook treeview:selected {
+    background: #264f78;
+    color: #ffffff;
+}
+
+#rook-terminal {
+    background: #171b22;
+    color: #d8dee9;
+}
+
+#rook-source-view text selection {
+    background: #264f78;
+}
+
+#rook-file-list label {
+    font-family: "Monospace";
+    font-size: 9pt;
+}

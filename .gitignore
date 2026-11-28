@@ -1,0 +1,8 @@
+/build/
+/cmake-build-*/
+.rook-build/
+*.o
+*.a
+*.so
+*.core
+core
